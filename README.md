@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**VictorDebian/VictorDebian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Olá, sou o Victor!
 
-Here are some ideas to get you started:
+Desenvolvedor em constante aprendizado, apaixonado por Front-end e boas práticas de código.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-VictorDebian-black?style=for-the-badge&logo=github)](https://github.com/VictorDebian)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Silva-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-silva-3b0180205)
+
+
+
+### 🚀 Tecnologias que utilizo
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+</div>
+
